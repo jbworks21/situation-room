@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-    "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
-    "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-    "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
-    "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-    "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq62ped2ypy4o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cw8r75xm8v4po?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6lyw490z14jo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/11/18/israeli-court-extends-gaza-doctor-abu-safias-detention-without-charge?traffic_source=rss",
@@ -499,9 +489,99 @@
     "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
     "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
-    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
   ],
   "recent_items": [
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "BBC WORLD",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Afghan school rocked by deadly blast",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
+      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "AL JAZEERA",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "11/28 21:34 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "11/28 13:55 UTC",
       "source": "BBC WORLD",
@@ -779,86 +859,6 @@
       "source": "AL JAZEERA",
       "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
       "link": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-      "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 23:14 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "11/27 14:43 UTC",
-      "source": "BBC WORLD",
-      "title": "Hundreds of thousands still without power after storms hit US on Thanksgiving",
-      "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/27 14:43 UTC",
-      "source": "BBC WORLD",
-      "title": "Leaders clash in final Spain election debate as housing dominates run-in",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/27 14:43 UTC",
-      "source": "BBC WORLD",
-      "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-      "link": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
