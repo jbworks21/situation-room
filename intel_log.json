@@ -1,23 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
-    "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-    "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-    "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-    "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-tests-new-edge-lockdown-mode-that-disables-gpu-apis/",
-    "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-    "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-    "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-    "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-    "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-    "https://thehackernews.com/2026/11/everything-is-web-application-including.html",
-    "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-    "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqn70vxp5p4no?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwz0k3172xzko?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/20/haiti-police-say-34-gang-members-killed-in-capital-raid?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/20/el-salvadors-bukele-expected-to-formalise-bid-for-third-presidential-term?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/20/four-bodies-recovered-after-senegal-boat-capsizes-amid-migration-surge?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-houthis-escalate-attacks-on-saudi-capital?traffic_source=rss",
@@ -499,9 +481,171 @@
     "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
+    "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
   ],
   "recent_items": [
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+      "link": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "How likely are Manchester United to be relegated from the Premier League?",
+      "link": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+      "link": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+      "link": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "11/30 11:06 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "11/30 01:53 UTC",
       "source": "BBC WORLD",
@@ -717,150 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "BBC WORLD",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "BBC WORLD",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-      "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Bondi Beach attack hero receives Australia\u2019s highest bravery award",
-      "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
-      "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-      "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Philippine families seek justice as Duterte\u2019s ICC trial set to open",
-      "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 11:32 UTC",
-      "source": "AL JAZEERA",
-      "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Australia\u2019s Labor suffers landslide defeat in Victoria state election",
-      "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Police officer set on fire during Albania protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Electric scooter interrupts Polish football match",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Men in Vienna rally against violence towards women",
-      "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Can the US regain influence in the Sahel?",
-      "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/29 02:50 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "11/28 21:34 UTC",
-      "source": "BBC WORLD",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "11/28 21:34 UTC",
-      "source": "AL JAZEERA",
-      "title": "Will Spain vote in the right wing for the first time in 50 years?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
