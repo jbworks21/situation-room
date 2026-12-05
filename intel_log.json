@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/11/24/nvidia-live-markets-surge-as-jensen-huang-returns-as-ceo?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/11/24/arsenal-borussia-dortmund-champions-league-predictions-lineups-streaming?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/24/pennsylvania-reports-ninth-measles-death-in-ongoing-state-outbreak?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/24/danish-court-backs-ghetto-law-used-to-evict-non-western-residents?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/24/car-bomb-strikes-governors-office-in-meta-colombia?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/24/indias-best-known-bottled-water-under-scrutiny?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/24/who-chief-visits-cuba-as-healthcare-system-deteriorates?traffic_source=rss",
-    "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +485,135 @@
     "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
     "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
     "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+    "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+    "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+    "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+    "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
   ],
   "recent_items": [
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "BBC WORLD",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "BBC WORLD",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "How Gukesh Dommaraju is inspiring India\u2019s next \u2018chess superheroes\u2019",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "AL JAZEERA",
+      "title": "Daughter of Uzbekistan\u2019s president elected governing party leader",
+      "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
+      "link": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Russia expands military sites near Finland as tensions with Europe mount",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/05 01:13 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/04 18:16 UTC",
       "source": "BBC WORLD",
@@ -747,118 +859,6 @@
       "source": "BBC WORLD",
       "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "BBC WORLD",
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
-      "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Marseille fan charged after violence at Europa League match against Levski",
-      "link": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "link": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-      "link": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli settlers want to rid the Holy Land of Christians",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US general discusses peacekeeping force in southern Gaza",
-      "link": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US Army looks to transform commercial bulldozers for combat",
-      "link": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 09:06 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-      "link": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
       "priority": false,
       "theater": "GLOBAL"
     }
