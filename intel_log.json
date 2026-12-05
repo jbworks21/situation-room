@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-    "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-    "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-    "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-    "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-    "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-    "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-    "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-    "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-    "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmglrz462nn6o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/11/25/who-chief-urges-end-to-us-fuel-blockade-on-cuba?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/25/senegal-fans-celebrate-afcon-legal-victory-over-morocco?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/25/iran-whips-singer-parastoo-ahmadi-74-times-over-youtube-concert?traffic_source=rss",
@@ -499,9 +485,127 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
     "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
   ],
   "recent_items": [
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "BBC WORLD",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Stones thrown at Venezuelan opposition leader Machado\u2019s convoy",
+      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "ICE officers shoot and critically injure Texas man",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/05 18:38 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/05 09:33 UTC",
       "source": "BBC WORLD",
@@ -757,110 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Ukraine\u2019s Western allies vow tougher clampdown on Russia\u2019s \u2018shadow fleet\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli army kills at least four people near southern Syria buffer zone",
-      "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "NSA releases unprecedented alert about cyber security",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "AL JAZEERA",
-      "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-      "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Austria to extend compulsory military service to 9 months",
-      "link": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "China to display wide array of weapons at air show",
-      "link": "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin\u2019s first batch",
-      "link": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "The PLA super-sizes its weapons displays it at China\u2019s biennial air show",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/04 18:16 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
-      "link": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
