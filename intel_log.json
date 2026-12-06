@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwg7l5ve251ko?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq0l34e4kkr5o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/25/us-education-department-probes-virginia-schools-after-sexual-abuse-scandal?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/25/baby-aliyah-steals-the-show-during-australian-senate-debate?traffic_source=rss",
-    "https://www.aljazeera.com/video/inside-story/2026/11/25/whats-behind-europes-protests?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/25/migrant-wrongly-deported-by-trump-leaves-us-for-spain?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_man-with-alzheimers-rescued-after-11-days-in-amazon-251126?traffic_source=rss",
-    "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
     "https://www.defensenews.com/global/europe/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi/",
     "https://www.defensenews.com/video/2026/11/25/blast-heard-smoke-seen-rising-over-farmland-near-iowa-army-lead-azide-detonation-site/",
     "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
@@ -499,9 +487,117 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
     "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
     "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+    "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
   ],
   "recent_items": [
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Gambian president wins third term in tight election",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "US says F-16 likely downed by \u2018incorrect targeting\u2019 near Iran",
+      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting",
+      "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Qatar\u2019s PM says ending violence against Palestinians is a priority",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "The Gambia\u2019s incumbent Barrow re-elected for third presidential term",
+      "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Qatar\u2019s PM praises Trump\u2019s willingness to engage with adversaries",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+      "link": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/06 23:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/06 17:40 UTC",
       "source": "BBC WORLD",
@@ -763,102 +859,6 @@
       "source": "AL JAZEERA",
       "title": "Bethlehem Christmas tree lights up during troubled times",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/06 00:47 UTC",
-      "source": "AL JAZEERA",
-      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/06 00:47 UTC",
-      "source": "AL JAZEERA",
-      "title": "How Google Maps is failing Palestinians",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/06 00:47 UTC",
-      "source": "AL JAZEERA",
-      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/06 00:47 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/06 00:47 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "BBC WORLD",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Stones thrown at Venezuelan opposition leader Machado\u2019s convoy",
-      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/05 18:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "ICE officers shoot and critically injure Texas man",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
