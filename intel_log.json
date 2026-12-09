@@ -1,22 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
     "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
     "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
     "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
@@ -499,9 +482,162 @@
     "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
     "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+    "https://www.defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+    "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+    "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
   ],
   "recent_items": [
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "AI is \u2018slipping beyond our control\u2019, top Microsoft executive warns",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "US Supreme Court weighs Arizona\u2019s proof-of-citizenship voter requirements",
+      "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions",
+      "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "Houthi missile attack on Riyadh\u2019s Kingdom Tower in Saudi Arabia injures 13",
+      "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "US says Iran\u2019s economic collapse in \u2018acceleration phase\u2019",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "AL JAZEERA",
+      "title": "PSG endure one of their \u2018worst matches\u2019 says Luis Enrique after Villa draw",
+      "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Washington think tank introduces \u2018lighthouse projects\u2019 to reinvigorate US shipbuilding",
+      "link": "https://www.defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US Air Force confirms space weapons testing amid China\u2019s own acceleration",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "link": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Autonomous Black Hawk navigates, lands without assistance",
+      "link": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/09 04:16 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/08 19:27 UTC",
       "source": "BBC WORLD",
@@ -725,142 +861,6 @@
       "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
       "priority": false,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/08 19:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BBC WORLD",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BBC WORLD",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BBC WORLD",
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "Attacks on water systems are now a common feature of war",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
-      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "Australian man arrested on suspicion of spying for China",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "Failed UN leadership is failing UN staff",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "Messi to consider football future \u2018year by year\u2019 after difficult period",
-      "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump demands \u2018retribution\u2019 over fatal subway attack",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "AL JAZEERA",
-      "title": "ICE officer kicked in head as their suspect escapes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/08 07:00 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/07 20:56 UTC",
-      "source": "BBC WORLD",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/07 20:56 UTC",
-      "source": "BBC WORLD",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/07 20:56 UTC",
-      "source": "BBC WORLD",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
