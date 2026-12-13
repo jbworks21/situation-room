@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
-    "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
     "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
@@ -499,9 +486,126 @@
     "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
     "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-    "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+    "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
+    "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
   ],
   "recent_items": [
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "BBC WORLD",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "BBC WORLD",
+      "title": "What we know about the deadly Serbia factory blast",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "BBC WORLD",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "BBC WORLD",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "BBC WORLD",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen\u2019s Taiz intensifies",
+      "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Residents remain in shock after Serbia\u2019s Baric explosion",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Malcolm X: Justice by any means",
+      "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+      "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "How war is reshaping business, trade and the economy in Sudan",
+      "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "AL JAZEERA",
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 14:10 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/13 00:55 UTC",
       "source": "BBC WORLD",
@@ -755,110 +859,6 @@
       "source": "AL JAZEERA",
       "title": "ECOWAS must reclaim authority in West Africa",
       "link": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hundreds injured in explosions at Serbian explosives factory",
-      "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
-      "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Troops\u2019 pay raises outlined as Congress debates budget | Headlines",
-      "link": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Italy weighs sovereignty fallout of Iceye\u2019s bid for Avio; Leonardo to up its stake",
-      "link": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/12 08:36 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
