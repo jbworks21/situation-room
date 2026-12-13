@@ -1,26 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights?traffic_source=rss",
-    "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
-    "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/",
-    "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/",
-    "https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters/",
-    "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/",
-    "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/",
-    "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
-    "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-    "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-    "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
     "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
     "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
@@ -499,9 +478,190 @@
     "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
     "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
     "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   ],
   "recent_items": [
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump condemns Milwaukee mosque shooting",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Tens of thousands rally against far-right AfD across Germany",
+      "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Milwaukee Muslim leaders speak out after shooting: \u2018Faiths are in danger\u2019",
+      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/13 00:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/12 08:36 UTC",
       "source": "BBC WORLD",
@@ -701,166 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BBC WORLD",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-      "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-      "priority": false,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-      "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "\u2018The era of colonial domination is over\u2019 says Ghana\u2019s president",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "Muslim student referred to counter-terrorism unit after Palestine protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "AL JAZEERA",
-      "title": "Putin claims Ukraine conquests as CIA chief says \u2018Russia\u2019s not doing well\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "German parliament approves \u20ac3 billion in military purchases, mostly Patriot missiles",
-      "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
-      "link": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Estonia selects CSG to build nation\u2019s explosives plant",
-      "link": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
-      "priority": false,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Rheinmetall unveils missile vehicle for Germany\u2019s revived Army air defense branch",
-      "link": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/11 16:55 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
