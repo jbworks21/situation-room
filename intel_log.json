@@ -1,36 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-    "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-    "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-    "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-    "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-    "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-    "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-    "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
-    "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-    "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-    "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-    "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-    "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
     "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
     "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
@@ -499,9 +468,280 @@
     "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
     "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-    "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+    "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+    "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+    "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+    "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+    "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
   ],
   "recent_items": [
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BBC WORLD",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Stellantis cuts North American production amid vehicle backlog",
+      "link": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "EU and Israel to reset ties as Kallas says new government \u2018wants change\u2019",
+      "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Planes collide at JFK Airport, injuring three",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "Same city, new fight for Algeria\u2019s Olympic champion Imane Khelif",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "AL JAZEERA",
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "South Korea considers new military command amid wartime control talks with US",
+      "link": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+      "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/15 16:56 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/14 23:09 UTC",
       "source": "BBC WORLD",
@@ -621,246 +861,6 @@
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
       "priority": true,
       "theater": "MIDEAST"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Government funding bill includes $27B boost for military",
-      "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
-      "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Buzz off: US Army wants uniforms to repel insects",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
-      "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "More critical supplies, faster: A conversation with the Army Material Command",
-      "link": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Global arms makers notch record sales | Defense Dollars",
-      "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 23:09 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump \u2018not happy\u2019 with Houthi targeting of Saudi Arabia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Australia\u2019s Albanese calls for human oversight as AI cyberattacks escalate",
-      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Earthquake in northwest China kills at least 39",
-      "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "New dawn for Italian football after under-17 World Cup win",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/14 05:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Forty Indian coal miners feared trapped after mine explosion",
-      "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
