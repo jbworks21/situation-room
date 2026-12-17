@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-    "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-    "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
     "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -499,9 +483,153 @@
     "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "https://thehackernews.com/2026/12/rebuild-planet.html",
     "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+    "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
   ],
   "recent_items": [
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BBC WORLD",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli attack on UN troops raises questions over Syria mission",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Another miserable night in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
+      "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Hegseth\u2019s \u2018Elite 8\u2019 to expand Pentagon \u2018Drone Dominance\u2019 program",
+      "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 00:45 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/16 18:39 UTC",
       "source": "BBC WORLD",
@@ -731,134 +859,6 @@
       "source": "THE HACKER NEWS",
       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
       "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "AI is opening a new frontier of exploitation in the Global South",
-      "link": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump\u2019s G20 photo lineup sparks debate as UK\u2019s Burnham put at the back",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Should AI be shaped by faith?",
-      "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "India coal mine blast death toll rises to 18",
-      "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 07:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-      "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
       "priority": true,
       "theater": "CYBER"
     }
