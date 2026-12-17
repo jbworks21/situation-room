@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
-    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-    "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-    "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
-    "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
@@ -499,9 +483,145 @@
     "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+    "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
   ],
   "recent_items": [
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "BBC WORLD",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "BBC WORLD",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "BBC WORLD",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "US \u2018most likely\u2019 broke war laws hiding troops in Gulf hotels: Report",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Senator says Army chief\u2019s nomination held due to lack of confidence in Hegseth",
+      "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 22:40 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/17 18:55 UTC",
       "source": "BBC WORLD",
@@ -741,126 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:58 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/17 13:58 UTC",
-      "source": "BBC WORLD",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "EU announces record $2bn fine against TikTok for \u2018addictive design\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "A Model Predator",
-      "link": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "CAS throws out Morocco\u2019s appeal over Senegal AFCON title decision",
-      "link": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "\u2018Streets on fire\u2019: Political violence grips Israel for another night",
-      "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Pentagon seeks \u2018elite engineers\u2019 for new weapons development group",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
