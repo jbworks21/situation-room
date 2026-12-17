@@ -1,32 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-    "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-    "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-    "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
-    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-    "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
@@ -499,9 +472,244 @@
     "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
     "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
     "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+    "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+    "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
+    "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
+    "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+    "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+    "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+    "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
   ],
   "recent_items": [
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BBC WORLD",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "\u2018We want life\u2019: Tunisians rally against Saied on uprising anniversary",
+      "link": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Qatar grant aims to ease Gaza\u2019s fuel crisis",
+      "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "AL JAZEERA",
+      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+      "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+      "link": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Congress passes sweeping veterans benefits bill",
+      "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
+      "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
+      "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/17 18:55 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/17 13:58 UTC",
       "source": "BBC WORLD",
@@ -653,214 +861,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "priority": true,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 13:59 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "BBC WORLD",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "BBC WORLD",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Pre-schooler tempts fate with 100 kilogram pet python",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Asian stock markets climb amid renewed faith in AI boom",
-      "link": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Tunisia is in revolt again, but this time it is different",
-      "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Where does Maduro\u2019s trial stand, and is he immune from US prosecution?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why are the Houthis targeting Yemen\u2019s coastguard?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iraq\u2019s al-Zaidi wins support with bid to tackle corruption and armed groups",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Sen. Thom Tillis says he expects defense bill debate \u2018through the weekend\u2019",
-      "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-      "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/17 06:53 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "BBC WORLD",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli attack on UN troops raises questions over Syria mission",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-      "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Another miserable night in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/17 00:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
-      "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
