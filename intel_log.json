@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-    "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
@@ -499,9 +485,119 @@
     "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
     "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+    "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
+    "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
   ],
   "recent_items": [
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "BBC WORLD",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "BBC WORLD",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "BBC WORLD",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pre-schooler tempts fate with 100 kilogram pet python",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Asian stock markets climb amid renewed faith in AI boom",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Tunisia is in revolt again, but this time it is different",
+      "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Where does Maduro\u2019s trial stand, and is he immune from US prosecution?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why are the Houthis targeting Yemen\u2019s coastguard?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iraq\u2019s al-Zaidi wins support with bid to tackle corruption and armed groups",
+      "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Sen. Thom Tillis says he expects defense bill debate \u2018through the weekend\u2019",
+      "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+      "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/17 06:53 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/17 00:45 UTC",
       "source": "BBC WORLD",
@@ -765,102 +861,6 @@
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
       "priority": true,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
-      "link": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
-      "link": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/16 18:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
