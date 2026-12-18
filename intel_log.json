@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
-    "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-    "https://www.defensenews.com/industry/2026/12/08/us-marine-corps-seeks-device-to-scan-enemy-vehicles-for-digital-data/",
-    "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-    "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-    "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-    "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
     "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
     "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
@@ -499,9 +483,153 @@
     "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
     "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
     "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+    "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+    "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+    "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+    "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
   ],
   "recent_items": [
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "BBC WORLD",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "BBC WORLD",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Mauritius agrees \u2018roadmap\u2019 with UK over Chagos islands: PM",
+      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Q&A: US envoy Tom Barrack discusses Iraq\u2019s disarmament plan with Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli military to remain in Gaza \u2018a very long time\u2019: Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "US farm bill passes Senate, heads to Trump for signature",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "President is \u2018dead wrong\u2019 for supporting Putin in Ukraine negotiations: senator",
+      "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+      "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "RTX awards subcontract to GM for Tomahawk missile components",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/18 19:29 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/18 14:41 UTC",
       "source": "BBC WORLD",
@@ -731,134 +859,6 @@
       "source": "AL JAZEERA",
       "title": "Israel\u2019s Defence Minister Lieberman to meet Board of Peace: How will it go?",
       "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "What\u2019s behind Pakistan\u2019s claim of Indian, Afghan support for Baloch rebels?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "Death toll from India coal mine explosion rises to 42",
-      "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "Former Kosovo PM released after supporters violently confront police",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "Everton crush Fleetwood Town\u2019s League Cup dream to reach semifinals",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 07:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "BBC WORLD",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "AL JAZEERA",
-      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "AL JAZEERA",
-      "title": "Venezuela\u2019s Maduro seeks dismissal of US charges, citing sovereign immunity",
-      "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "AL JAZEERA",
-      "title": "Republicans defy Trump and override veto to release Epstein files",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "AL JAZEERA",
-      "title": "Panel refers Andy Ogles to US Justice Department over \u2018inflated\u2019 funds",
-      "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 01:56 UTC",
-      "source": "AL JAZEERA",
-      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
       "priority": false,
       "theater": "MIDEAST"
     }
