@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-    "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
@@ -499,9 +488,108 @@
     "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss"
+    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
   ],
   "recent_items": [
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "BBC WORLD",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "BBC WORLD",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
+      "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "\u2018Palestinian prisoners\u2019 protest Israel\u2019s death penalty law outside embassy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "AL JAZEERA",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/19 18:41 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/19 14:28 UTC",
       "source": "BBC WORLD",
@@ -773,94 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "How UNESCO\u2019s intangible heritage list became a political flashpoint",
-      "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "US government to extend Trump tariff refunds to small importers",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "China launches new remote sensing satellite",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "\u2018We are one\u2019: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Germany, RTX\u2019s Raytheon ink $1.9 billion deal for Patriot fire units",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 23:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "priority": false,
-      "theater": "CYBER"
     }
   ]
 }
