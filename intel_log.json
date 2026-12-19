@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-    "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
-    "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
-    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-    "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-    "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
     "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
     "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
     "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
@@ -499,9 +488,108 @@
     "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
     "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
     "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "BBC WORLD",
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "BBC WORLD",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "BBC WORLD",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "BBC WORLD",
+      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers\u2019 deaths",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran targets ship-to-ship transfers \u2013 can it drive down Hormuz shipping?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "France deploys police nationwide ahead of cost-of-living protests",
+      "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russia kills one, injures three in attacks on Ukraine\u2019s Zaporizhzhia",
+      "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/19 14:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jansen\u2019s IPL exit left Punjab Kings \u2018in the lurch\u2019, says coach Ponting",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
     {
       "time": "12/19 08:24 UTC",
       "source": "BBC WORLD",
@@ -773,94 +861,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
       "priority": false,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "BBC WORLD",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "BBC WORLD",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Mauritius agrees \u2018roadmap\u2019 with UK over Chagos islands: PM",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Q&A: US envoy Tom Barrack discusses Iraq\u2019s disarmament plan with Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli military to remain in Gaza \u2018a very long time\u2019: Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/18 19:29 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "President is \u2018dead wrong\u2019 for supporting Putin in Ukraine negotiations: senator",
-      "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
