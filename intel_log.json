@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-    "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
@@ -499,9 +490,74 @@
     "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+    "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
   ],
   "recent_items": [
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "BBC WORLD",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "AL JAZEERA",
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "AL JAZEERA",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "AL JAZEERA",
+      "title": "Canada\u2019s commitment to international law stops at Palestine",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/19 02:27 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+      "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
     {
       "time": "12/18 23:01 UTC",
       "source": "BBC WORLD",
@@ -805,62 +861,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
       "priority": false,
       "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "IPL vs PSL: The battle for cricket\u2019s biggest stars",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "Baby\u2019s death in Gaza highlights Israel\u2019s restrictions on essential supplies",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli forces fire stun grenades at Al Jazeera crew",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "AL JAZEERA",
-      "title": "Pochettino seeks \u2018whole package\u2019 in January to save Man Utd from relegation",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/18 14:41 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "South Korea bets big on unmanned weaponry in standoff with the North",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
-      "priority": false,
-      "theater": "INDOPACIFIC"
     }
   ]
 }
