@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-    "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-    "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-    "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-    "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-    "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
@@ -499,9 +492,72 @@
     "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/20 20:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump\u2019s desk",
+      "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
     {
       "time": "12/20 16:51 UTC",
       "source": "BBC WORLD",
@@ -805,62 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
-      "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Spain\u2019s rail operator hit by cyberattack, compromising personal data",
-      "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Spotify Wrapped: How much does it know about you?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 18:41 UTC",
-      "source": "BBC WORLD",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
