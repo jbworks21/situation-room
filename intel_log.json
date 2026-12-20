@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
@@ -499,9 +494,54 @@
     "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+    "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/20 23:47 UTC",
+      "source": "AL JAZEERA",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 23:47 UTC",
+      "source": "AL JAZEERA",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 23:47 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem\u2019s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 23:47 UTC",
+      "source": "AL JAZEERA",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 23:47 UTC",
+      "source": "AL JAZEERA",
+      "title": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
+      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
     {
       "time": "12/20 20:28 UTC",
       "source": "AL JAZEERA",
@@ -819,46 +859,6 @@
       "source": "AL JAZEERA",
       "title": "UN set for caretaker leader: Here\u2019s what we know",
       "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 00:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Arsenal vs Manchester United: Premier League \u2013 teams, prediction, lineups",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 00:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 00:29 UTC",
-      "source": "AL JAZEERA",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/19 21:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
