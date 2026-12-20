@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
-    "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/",
-    "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
-    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-    "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-    "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
     "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
     "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
     "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +492,72 @@
     "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
+    "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+    "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why has Nigeria\u2019s national power grid crashed again?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces",
+      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "UN set for caretaker leader: Here\u2019s what we know",
+      "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Arsenal vs Manchester United: Premier League \u2013 teams, prediction, lineups",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 00:29 UTC",
+      "source": "AL JAZEERA",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
     {
       "time": "12/19 21:54 UTC",
       "source": "BBC WORLD",
@@ -805,62 +861,6 @@
       "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 08:24 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/19 08:24 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/19 08:24 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/19 02:27 UTC",
-      "source": "BBC WORLD",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 02:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Belgian inmates stage prison break worthy of cinema",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 02:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 02:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
     }
   ]
 }
