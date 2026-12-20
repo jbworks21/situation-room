@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
-    "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
-    "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-    "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
-    "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
     "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
     "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
     "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -499,9 +490,82 @@
     "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+    "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "BBC WORLD",
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "BBC WORLD",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+      "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Weakened but not finished? Lebanon grapples with Hezbollah\u2019s future",
+      "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pakistan and India summon diplomats over border incident",
+      "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/20 11:40 UTC",
+      "source": "AL JAZEERA",
+      "title": "War and poverty put pregnant women\u2019s lives at risk in Yemen",
+      "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
     {
       "time": "12/20 05:33 UTC",
       "source": "BBC WORLD",
@@ -795,70 +859,6 @@
       "source": "BBC WORLD",
       "title": "US says thousands of Somali refugees could be deported",
       "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "BBC WORLD",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "BBC WORLD",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "BBC WORLD",
-      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers\u2019 deaths",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran targets ship-to-ship transfers \u2013 can it drive down Hormuz shipping?",
-      "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/19 14:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "France deploys police nationwide ahead of cost-of-living protests",
-      "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
