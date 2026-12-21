@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-    "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
@@ -499,9 +483,153 @@
     "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   ],
   "recent_items": [
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BBC WORLD",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BBC WORLD",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BBC WORLD",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BBC WORLD",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BBC WORLD",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "Manchester United fans watch their team sink to 90-year low",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "Australians rally against state gov\u2019t plan to scrap First Nations treaty",
+      "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "Netanyahu\u2019s strategy: Turn violent protests into a path back to power",
+      "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "France\u2019s Macron to visit peacekeepers as tension rises in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+      "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "AL JAZEERA",
+      "title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+      "link": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/21 12:11 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/21 04:04 UTC",
       "source": "BBC WORLD",
@@ -731,134 +859,6 @@
       "source": "AL JAZEERA",
       "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu\u2019s policies",
       "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Fourth baby dies from severe cold in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hidden In Plain Sight | True Crime Reports",
-      "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "What\u2019s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "US Senate scraps Trump\u2019s Colombia ambassador pick, stalls Saudi nomination",
-      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 16:51 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "BBC WORLD",
-      "title": "Jordan executes three men over deadly church shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "BBC WORLD",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "Weakened but not finished? Lebanon grapples with Hezbollah\u2019s future",
-      "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "Pakistan and India summon diplomats over border incident",
-      "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/20 11:40 UTC",
-      "source": "AL JAZEERA",
-      "title": "War and poverty put pregnant women\u2019s lives at risk in Yemen",
-      "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/20 05:33 UTC",
-      "source": "BBC WORLD",
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "MIDEAST"
     }
