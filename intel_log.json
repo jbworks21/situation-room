@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-    "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
-    "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
@@ -499,9 +483,153 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
   ],
   "recent_items": [
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "BBC WORLD",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "BBC WORLD",
+      "title": "India bans foreigners from joining anti-government protests",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "BBC WORLD",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+      "link": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "The German government risks losing the public on foreign policy",
+      "link": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "MERS cases confirmed in China: Here\u2019s what you need to know",
+      "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/22 09:51 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/22 02:48 UTC",
       "source": "BBC WORLD",
@@ -733,134 +861,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "priority": false,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 21:13 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/21 12:11 UTC",
-      "source": "BBC WORLD",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/21 12:11 UTC",
-      "source": "BBC WORLD",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/21 12:11 UTC",
-      "source": "BBC WORLD",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/21 12:11 UTC",
-      "source": "BBC WORLD",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
