@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-    "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
-    "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
-    "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
-    "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-    "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
     "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
     "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
@@ -499,9 +483,137 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   ],
   "recent_items": [
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BBC WORLD",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BBC WORLD",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BBC WORLD",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BBC WORLD",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BBC WORLD",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jake Paul pledges to test \u2018titanium jaw\u2019 as barbs fly before Doumbe clash",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "\u2018Outrageous\u2019: Florida blacklists EU nations over Israeli settlement curbs",
+      "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "Christmas tree in Beirut\u2019s Martyrs\u2019 Square set ablaze",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "AL JAZEERA",
+      "title": "Qatar\u2019s hedge against Hormuz, and the opportunity beyond it",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 09:36 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/23 02:43 UTC",
       "source": "AL JAZEERA",
@@ -749,118 +861,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "India\u2019s coal mine disaster: Families clash with government over delays",
-      "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
-      "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US Navy\u2019s Virginia-class submarines are 3 years behind schedule",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
-      "link": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
-      "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Analysis: Chinese satellite weapon test marks \u2018Sputnik moment\u2019 in new space race",
-      "link": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "priority": false,
-      "theater": "CYBER"
     }
   ]
 }
