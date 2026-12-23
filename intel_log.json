@@ -1,28 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-    "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-    "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-    "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-    "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-    "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-    "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-    "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
     "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
     "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
     "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
@@ -499,9 +476,216 @@
     "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
     "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
     "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+    "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+    "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
   ],
   "recent_items": [
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BBC WORLD",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BBC WORLD",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BBC WORLD",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "People in Lebanon adapt to protests and road closures",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "Settler raids and demolitions mount as Israel pushes \u2018Greater Jerusalem\u2019",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran\u2019s strategy for a wider war and building economic resilience",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "Chelsea\u2019s Cole Palmer has home burgled during Premier League game",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "AL JAZEERA",
+      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Analysis: 2027, the year of unfinished wars?",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Japan to fortify Iwo Jima with new military base",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/23 17:01 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/23 09:36 UTC",
       "source": "BBC WORLD",
@@ -675,190 +859,6 @@
       "source": "BBC WORLD",
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "BBC WORLD",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "BBC WORLD",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Maradona\u2019s medical team sentenced over football legend\u2019s death",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Are Hezbollah protests an existential fight?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-      "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-      "link": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 22:17 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "BBC WORLD",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/22 17:24 UTC",
-      "source": "AL JAZEERA",
-      "title": "Diego Maradona: The people\u2019s anti-colonial footballer",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
