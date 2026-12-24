@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
-    "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
-    "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
-    "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
-    "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-    "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
     "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "https://thehackernews.com/2026/12/rebuild-planet.html",
     "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -499,9 +485,127 @@
     "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/"
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+    "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   ],
   "recent_items": [
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "BBC WORLD",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "BBC WORLD",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "Suicide attack kills several at funeral in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "What\u2019s an FP-7, Ukraine\u2019s first locally produced ballistic missile?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "The Arab world must tame the panther of identity",
+      "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "AL JAZEERA",
+      "title": "Can India challenge China\u2019s manufacturing dominance?",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 09:52 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/24 02:52 UTC",
       "source": "BBC WORLD",
@@ -757,110 +861,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran\u2019s strategy for a wider war and building economic resilience",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Chelsea\u2019s Cole Palmer has home burgled during Premier League game",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Analysis: 2027, the year of unfinished wars?",
-      "link": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Japan to fortify Iwo Jima with new military base",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
