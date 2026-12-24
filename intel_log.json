@@ -1,25 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-    "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
     "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +479,189 @@
     "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+    "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
   ],
   "recent_items": [
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BBC WORLD",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Three killed, seven injured in car explosion in Syria\u2019s Damascus",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "AL JAZEERA",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+      "link": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/24 17:02 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/24 09:52 UTC",
       "source": "BBC WORLD",
@@ -701,166 +861,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
       "priority": false,
       "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "International force to deploy to Gaza by February: Board of Peace official",
-      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "Beirut port blast: Are victims\u2019 families closer to justice?",
-      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 22:02 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "People in Lebanon adapt to protests and road closures",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Settler raids and demolitions mount as Israel pushes \u2018Greater Jerusalem\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/23 17:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
