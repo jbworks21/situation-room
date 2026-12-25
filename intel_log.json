@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
     "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
@@ -499,9 +491,73 @@
     "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
     "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
-    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "BBC WORLD",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "\u2018You\u2019ve arrested Santa,\u2019 man dressed up as Santa Claus says after arrest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "Gaza\u2019s Christians mark fourth Christmas amid genocide",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 02:42 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: US says Iran \u2018lying\u2019 about tankers hitting mines in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
     {
       "time": "12/24 22:06 UTC",
       "source": "BBC WORLD",
@@ -805,62 +861,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
       "priority": false,
       "theater": "MIDEAST"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "The Arab world must tame the panther of identity",
-      "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "AL JAZEERA",
-      "title": "Can India challenge China\u2019s manufacturing dominance?",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/24 09:52 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
