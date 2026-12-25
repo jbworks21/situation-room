@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-    "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-    "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
-    "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
-    "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
-    "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
-    "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
-    "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
     "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
     "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
     "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -499,9 +488,108 @@
     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
     "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   ],
   "recent_items": [
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "BBC WORLD",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "BBC WORLD",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "UK homeless remain on streets despite PM\u2019s festive pledge",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "As Trump again threatens Iran, what are the war\u2019s prospects in 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump says \u2018MERRY CHRISTMAS\u2019 while railing against criminals, immigration",
+      "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/25 22:03 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/25 17:04 UTC",
       "source": "BBC WORLD",
@@ -773,94 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "priority": true,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "The UN\u2019s blue helmets: Who risks their lives to keep the peace?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Hegseth authorizes more military flights for ICE deportations",
-      "link": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/24 17:02 UTC",
-      "source": "BBC WORLD",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
