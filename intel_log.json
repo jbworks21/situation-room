@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-    "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-    "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
     "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
     "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +491,81 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
     "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   ],
   "recent_items": [
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "King Charles warns of technology\u2019s potential for harm in Christmas message",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: Air strike hits vessel at Yemen\u2019s Houthi-run Ras Isa port",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 02:30 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/25 22:03 UTC",
       "source": "BBC WORLD",
@@ -797,70 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "priority": true,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "\u2018You\u2019ve arrested Santa,\u2019 man dressed up as Santa Claus says after arrest",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "Can Libya overcome its divisions and build a unified army?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "Gaza\u2019s Christians mark fourth Christmas amid genocide",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 02:42 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran war live: US says Iran \u2018lying\u2019 about tankers hitting mines in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "BBC WORLD",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/24 22:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
     }
   ]
 }
