@@ -1,20 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-    "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
-    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-    "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
     "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
     "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -499,9 +484,128 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
     "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
   ],
   "recent_items": [
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BBC WORLD",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BBC WORLD",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BBC WORLD",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BBC WORLD",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ukrainian war widow joins border guards after husband\u2019s death",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "South Sudanese refugee honoured as \u2018Poet of the Year\u2019 in Kenya",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/26 15:49 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/26 09:27 UTC",
       "source": "BBC WORLD",
@@ -757,110 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "Europe\u2019s far right says it is saving Christmas; but from whom?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "Supply chain \u2018chaos\u2019: China warns US against signing export bill",
-      "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "China launches remote-sensing satellites",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "AL JAZEERA",
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/25 17:04 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/25 09:54 UTC",
-      "source": "BBC WORLD",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/25 09:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "The language of Jesus, on the lips of Syria\u2019s children",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/25 09:54 UTC",
-      "source": "AL JAZEERA",
-      "title": "Syrians celebrate Christmas amid instability",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
     }
   ]
 }
