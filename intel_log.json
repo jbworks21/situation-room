@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
-    "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
-    "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-    "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
     "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
     "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
     "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +490,90 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+    "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
   ],
   "recent_items": [
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "BBC WORLD",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "BBC WORLD",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Yemen gov\u2019t forces launch air raids on Houthi targets in several provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need \u2018rest\u2019",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/27 09:50 UTC",
+      "source": "AL JAZEERA",
+      "title": "Thousands flee Sudan\u2019s Gallabat as army, RSF battle near Ethiopia border",
+      "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
     {
       "time": "12/27 02:44 UTC",
       "source": "BBC WORLD",
@@ -787,78 +859,6 @@
       "source": "AL JAZEERA",
       "title": "South Sudanese refugee honoured as \u2018Poet of the Year\u2019 in Kenya",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "AL JAZEERA",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "AL JAZEERA",
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/26 15:49 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/26 09:27 UTC",
-      "source": "BBC WORLD",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/26 09:27 UTC",
-      "source": "BBC WORLD",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/26 09:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
