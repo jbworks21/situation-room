@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-    "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
@@ -499,9 +487,117 @@
     "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
     "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+    "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
   ],
   "recent_items": [
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "BBC WORLD",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "BBC WORLD",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack",
+      "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Palestinian-American father held in Israel\u2019s Ofer prison without charge",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Could Havana invoke Cuba\u2019s \u2018War of the Whole People\u2019 doctrine?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Driver rescued alive after four days buried under snow in Kashmir",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why a white man is fighting to keep a Caribbean island Black",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 23:51 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/29 18:14 UTC",
       "source": "BBC WORLD",
@@ -765,102 +861,6 @@
       "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Seven killed as ethnic violence flares in India\u2019s Manipur",
-      "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Cristiano Ronaldo makes plea for world peace: \u2018Stop the wars\u2019",
-      "link": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "AL JAZEERA",
-      "title": "Malaysia\u2019s Anwar rules out Zahid return as deputy PM, offers new role",
-      "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "priority": false,
-      "theater": "CYBER"
     }
   ]
 }
