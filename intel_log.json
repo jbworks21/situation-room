@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
@@ -499,9 +485,135 @@
     "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
     "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
     "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+    "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+    "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   ],
   "recent_items": [
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "BBC WORLD",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "What does the US stand to gain from attacking Cuba?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Southern Australia warned of \u2018catastrophic\u2019 bushfire risk",
+      "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump blames Cuba for funding Black Lives Matter protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Morocco\u2019s Israel ties face public opposition over Gaza war",
+      "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why did the US attack Cuba?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US prepared for retaliation by Cuba that never came",
+      "link": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Polymarket bets placed before US strikes on Cuba, report says",
+      "link": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 02:45 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/28 19:46 UTC",
       "source": "BBC WORLD",
@@ -747,118 +859,6 @@
       "source": "AL JAZEERA",
       "title": "Political earthquake: Serbia elects student-backed professor as president",
       "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why Netanyahu needs chaos",
-      "link": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "US strikes Cuba live: Trump announces Havana port attacks",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump says US launched strike against Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "AL JAZEERA",
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 08:44 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 01:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 01:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "After France, who will shape the Sahel?",
-      "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 01:28 UTC",
-      "source": "AL JAZEERA",
-      "title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
