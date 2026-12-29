@@ -1,32 +1,5 @@
 {
   "seen_links": [
-    "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-    "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-    "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
     "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
@@ -499,9 +472,244 @@
     "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
     "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
     "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-    "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+    "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+    "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
   ],
   "recent_items": [
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BBC WORLD",
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BBC WORLD",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BBC WORLD",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BBC WORLD",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BBC WORLD",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "priority": false,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "UK PM \u2018can\u2019t support\u2019 but avoids condemning US attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Russian attack on Ukraine kills three people",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Trump says Cuban drones \u2018had a lot of bite.\u2019 Experts are divided.",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "The South China Sea cauldron threatens to boil over",
+      "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/29 18:14 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/29 10:27 UTC",
       "source": "BBC WORLD",
@@ -653,214 +861,6 @@
       "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
       "priority": false,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/29 10:27 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "BBC WORLD",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Southern Australia warned of \u2018catastrophic\u2019 bushfire risk",
-      "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Morocco\u2019s Israel ties face public opposition over Gaza war",
-      "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why did the US attack Cuba?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US prepared for retaliation by Cuba that never came",
-      "link": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "link": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 02:45 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "BBC WORLD",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Thailand\u2019s Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "\u2018Treacherous attack\u2019: Cuba severs diplomatic ties with US",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Damage and destruction at Cuban site after US strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump: Cuba was \u2018a direct threat to our homeland\u2019",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Building in Istanbul collapses onto highway during demolition",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "AL JAZEERA",
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
-      "link": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/28 19:46 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Trump, officials outline Cuba strikes",
-      "link": "https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/",
-      "priority": true,
-      "theater": "GLOBAL"
     }
   ]
 }
