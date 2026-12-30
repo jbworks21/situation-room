@@ -1,27 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-    "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-    "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-    "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
-    "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
-    "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
-    "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-    "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
-    "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
-    "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-    "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-    "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-    "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-    "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-    "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
     "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
     "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -499,9 +477,207 @@
     "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
     "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+    "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+    "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+    "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
   ],
   "recent_items": [
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BBC WORLD",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "In Lebanon\u2019s capital, one crisis bleeds into the next",
+      "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump\u2019s proposed Somalia remittance ban threatens a vital lifeline",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+      "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "AL JAZEERA",
+      "title": "Spain\u2019s king nominates right-wing leader to face parliamentary PM vote",
+      "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US Army accepts first M1E3 Abrams prototype",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Europe\u2019s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+      "link": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/30 20:22 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/30 13:01 UTC",
       "source": "BBC WORLD",
@@ -683,182 +859,6 @@
       "source": "AL JAZEERA",
       "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
       "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Yemen\u2019s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-      "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "US arrests businessman with alleged ties to Venezuela\u2019s Nicolas Maduro",
-      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Muslims in German town to lose prayer space after AfD resolution",
-      "link": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "BBC WORLD",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "BBC WORLD",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack",
-      "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Palestinian-American father held in Israel\u2019s Ofer prison without charge",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Could Havana invoke Cuba\u2019s \u2018War of the Whole People\u2019 doctrine?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Driver rescued alive after four days buried under snow in Kashmir",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-      "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why a white man is fighting to keep a Caribbean island Black",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 23:51 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/29 18:14 UTC",
-      "source": "BBC WORLD",
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 18:14 UTC",
-      "source": "BBC WORLD",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 18:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/29 18:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "priority": false,
       "theater": "GLOBAL"
     }
