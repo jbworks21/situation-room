@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
     "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
@@ -499,9 +490,90 @@
     "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
     "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-    "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+    "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
   ],
   "recent_items": [
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "BBC WORLD",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "California hit with record breaking storm, impacting millions",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why does Gadarif matter in Sudan\u2019s war?",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "AL JAZEERA",
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "12/31 01:14 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "12/30 20:22 UTC",
       "source": "BBC WORLD",
@@ -789,78 +861,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
       "priority": false,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Cuba backlash puts distance between US and European allies",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "BBC WORLD",
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "At least 41 killed in truck crash in central Nigeria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 05:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-      "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
