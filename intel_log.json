@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
@@ -499,9 +486,126 @@
     "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
     "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-    "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+    "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+    "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
   ],
   "recent_items": [
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "BBC WORLD",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "BBC WORLD",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "BBC WORLD",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Colombian president warns of \u2018intensified offensive\u2019 after new drone attack",
+      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Cities across the world are welcoming 2027",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "AL JAZEERA",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+      "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "DARPA explores mining asteroids for rocket propellant",
+      "link": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 22:28 UTC",
+      "source": "BLEEPING COMPUTER",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/31 16:38 UTC",
       "source": "BBC WORLD",
@@ -757,110 +861,6 @@
       "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
       "priority": true,
       "theater": "EUROPE"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "BBC WORLD",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "California hit with record breaking storm, impacting millions",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why does Gadarif matter in Sudan\u2019s war?",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "AL JAZEERA",
-      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/31 01:14 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 20:22 UTC",
-      "source": "BBC WORLD",
-      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
     }
   ]
 }
