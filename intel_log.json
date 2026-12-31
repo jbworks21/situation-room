@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-    "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-    "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
     "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
     "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -499,9 +485,127 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+    "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+    "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
   ],
   "recent_items": [
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "BBC WORLD",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "INDOPACIFIC"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "BBC WORLD",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
+      "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "AL JAZEERA",
+      "title": "Man United end year on a high as confidence returns with back-to-back wins",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "12/31 08:20 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/31 01:14 UTC",
       "source": "BBC WORLD",
@@ -757,110 +861,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
       "priority": true,
       "theater": "EUROPE"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "BBC WORLD",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "BBC WORLD",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "How 2027 will be \u2018year of the machines\u2019 with fewer jobs for Brits: Report",
-      "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-      "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Why is Israel joining UNICEF\u2019s board despite killing 21,000 children?",
-      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "Giant hailstones pelt Argentina during severe storm",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "AL JAZEERA",
-      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-      "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-      "link": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/30 13:01 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "priority": false,
-      "theater": "CYBER"
     }
   ]
 }
