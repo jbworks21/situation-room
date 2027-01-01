@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-    "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
@@ -499,9 +487,109 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
     "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
     "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
-    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
   ],
   "recent_items": [
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "BBC WORLD",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Kim Jong Un urges Cuba to \u2018safeguard its sovereignty\u2019 following US strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "priority": false,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "AL JAZEERA",
+      "title": "Betting on the Cuba strike: What we know",
+      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 03:06 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "12/31 22:28 UTC",
       "source": "BBC WORLD",
@@ -773,94 +861,6 @@
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "priority": true,
       "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "BBC WORLD",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
-      "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Who can hold the US accountable for the Havana strike?",
-      "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-      "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-      "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "AL JAZEERA",
-      "title": "Man United end year on a high as confidence returns with back-to-back wins",
-      "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 08:20 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-      "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
