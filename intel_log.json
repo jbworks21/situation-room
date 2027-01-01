@@ -1,20 +1,5 @@
 {
   "seen_links": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-    "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
@@ -499,9 +484,144 @@
     "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
     "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
     "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+    "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+    "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
   ],
   "recent_items": [
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "BBC WORLD",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "BBC WORLD",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "priority": true,
+      "theater": "EUROPE"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "Cuba ready for \u2018serious\u2019 US talks after attack: What do Havana, Trump want?",
+      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "priority": true,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "New Year protests erupt in Berlin over house evictions",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "Groundbreaking law to create \u2018smoke-free\u2019 generation in the UK comes into force",
+      "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "AL JAZEERA",
+      "title": "\u2018Snow graves\u2019: Families mourn relatives killed in deadly Kashmir avalanche",
+      "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
+    {
+      "time": "01/01 11:39 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "priority": false,
+      "theater": "CYBER"
+    },
     {
       "time": "01/01 03:06 UTC",
       "source": "BBC WORLD",
@@ -741,126 +861,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
       "priority": true,
       "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "MSF France president calls Israel\u2019s UNICEF board seat \u2018unacceptable\u2019",
-      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "priority": true,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "US unemployment claims rise slightly as states recover from system breaches",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "AL JAZEERA",
-      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "DEFENSE NEWS",
-      "title": "China pursues \u2018launch-on-warning\u2019 nuclear posture, new Pentagon report says",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
-      "priority": true,
-      "theater": "INDOPACIFIC"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "BLEEPING COMPUTER",
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "12/31 16:38 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "priority": true,
-      "theater": "CYBER"
     }
   ]
 }
