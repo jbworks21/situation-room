@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-    "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-    "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-    "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
@@ -499,9 +487,109 @@
     "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
     "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
     "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-    "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+    "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+    "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+    "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+    "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
   ],
   "recent_items": [
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "BBC WORLD",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "BBC WORLD",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "BBC WORLD",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Trump wants all of Latin America to do as he says",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Mamelodi Sundowns\u2019 Arthur Sales dies aged 24 after training-ground injury",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "AL JAZEERA",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "priority": false,
+      "theater": "GLOBAL"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "DEFENSE NEWS",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "priority": true,
+      "theater": "MIDEAST"
+    },
+    {
+      "time": "01/02 07:30 UTC",
+      "source": "THE HACKER NEWS",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "priority": true,
+      "theater": "CYBER"
+    },
     {
       "time": "01/02 00:54 UTC",
       "source": "AL JAZEERA",
@@ -773,94 +861,6 @@
       "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "priority": true,
       "theater": "CYBER"
-    },
-    {
-      "time": "01/01 11:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "priority": true,
-      "theater": "CYBER"
-    },
-    {
-      "time": "01/01 11:39 UTC",
-      "source": "THE HACKER NEWS",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "priority": false,
-      "theater": "CYBER"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "BBC WORLD",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Kim Jong Un urges Cuba to \u2018safeguard its sovereignty\u2019 following US strikes",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Gaza families live in dire conditions as world ushers in New Year",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
-      "priority": false,
-      "theater": "MIDEAST"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "priority": true,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "priority": false,
-      "theater": "GLOBAL"
-    },
-    {
-      "time": "01/01 03:06 UTC",
-      "source": "AL JAZEERA",
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "priority": true,
-      "theater": "EUROPE"
     }
   ]
 }
